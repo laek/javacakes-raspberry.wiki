@@ -16,7 +16,7 @@ Welcome to the javacakes-raspberry wiki!
 
 # Timeline
 ## Week one:
-* Monday - all kind of research, provisional user stories
-* Tuesday - cont. research and clearer idea of MVP; setting up Raspberry Ri components
+* Monday - all kind of research
+* Tuesday - cont. research and clearer idea of MVP; setting up Raspberry Ri components, provisional user stories
 * Wednesday - MVP decided, user stories sketched
 * Thursday - ...
