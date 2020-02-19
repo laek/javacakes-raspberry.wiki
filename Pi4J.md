@@ -145,8 +145,6 @@ A complete example project demonstrating the GPIO pin triggers is provided here.
 
 ## Serial Communication
 Pi4J provides a simplified API to send and receive data using a serial port of the Raspberry's Pi.
-The following example project demonstrates implementing serial communication:
 
 ## System Information
 Pi4J provides an API to access system and network information from the Raspberry's Pi.
-The following example project demonstrates accessing system and network information:
