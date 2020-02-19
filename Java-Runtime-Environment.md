@@ -13,10 +13,10 @@ Integration libraries like Java Database Connectivity (JDBC) and Java Naming and
 Lang and util libraries like Java Archive (JAR).
 Other base libraries like Java Management Extensions (JMX), Java Native Interface (JNI) and Java for XML Processing (JAX-WS).
 
-### Javacakes Pi JRE
+### Javacakes Pi JRE - to be used for NetBeans configurations
 java - auto mode
   link best version is /usr/lib/jvm/java-11-openjdk-armhf/bin/java
-  link currently points to /usr/lib/jvm/java-11-openjdk-armhf/bin/java
+  ****link currently points to /usr/lib/jvm/java-11-openjdk-armhf/bin/java
   link java is /usr/bin/java
   slave java.1.gz is /usr/share/man/man1/java.1.gz
 /usr/lib/jvm/java-11-openjdk-armhf/bin/java - priority 1111
