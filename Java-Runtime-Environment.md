@@ -15,9 +15,9 @@ Other base libraries like Java Management Extensions (JMX), Java Native Interfac
 
 ### Javacakes Pi JRE - to be used for NetBeans configurations
 java - auto mode
-  link best version is /usr/lib/jvm/java-11-openjdk-armhf/bin/java
-  ****link currently points to /usr/lib/jvm/java-11-openjdk-armhf/bin/java
-  link java is /usr/bin/java
-  slave java.1.gz is /usr/share/man/man1/java.1.gz
-/usr/lib/jvm/java-11-openjdk-armhf/bin/java - priority 1111
-  slave java.1.gz: /usr/lib/jvm/java-11-openjdk-armhf/man/man1/java.1.gz
+  * link best version is /usr/lib/jvm/java-11-openjdk-armhf/bin/java
+  * **link currently points to /usr/lib/jvm/java-11-openjdk-armhf/bin/java**
+  * link java is /usr/bin/java
+  * slave java.1.gz is /usr/share/man/man1/java.1.gz
+* /usr/lib/jvm/java-11-openjdk-armhf/bin/java - priority 1111
+ * slave java.1.gz: /usr/lib/jvm/java-11-openjdk-armhf/man/man1/java.1.gz
