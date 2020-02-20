@@ -1,4 +1,4 @@
-**Day 1:**
+**Day 1:** 
 AM: Research about what was achievable in two weeks and what would give us enough work to do. We decided to go with the camera idea but weren’t exactly sure what we’d do specifically, but we had a few ideas with different levels of complexity we could work on. 
 
 PM: Research, set up the Raspberry pi and began trying to connect to it remotely. (Masha’s children went out and got us the raspberry pi camera)
