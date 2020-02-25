@@ -61,3 +61,27 @@ We have added a livestream function on a localhost server which works.
 We have now got a microphone and have connected this to the raspberry pi but it’s very quiet - we’re working on boosting the levels and then will attempt to connect to the pi using Google Duo, a chat service which we will use to speak to the person at the doorbell.
 
 We can now access the video livestream from the Pi from our laptops - when the picture is sent it will also start the livestream and send us a link where we can view a live feed of our doorbell - this is our 2nd MVP. The final step will be two way communication between the doorbell and the user. 
+
+
+**PM:**
+
+We encountered some problems with our microphone and spent the afternoon fixing them and making sure the video call worked from the Pi to our computers. Laura worked with a plug-in for java called intercom which lets you use java to speak with your IP address. We now have to decide if we want to use Duo or this intercom tool. 
+
+**Day 6:**
+
+**AM:**
+
+We split and began doing some more research on what we would use to host the video call between the user and the doorbell. We used a Java class called Robot which allowed us to control the pi’s mouse using java code, using this we were able to initiate a call using google duo by running a program. We are also still looking into possible ways to test our code.
+
+**PM:**
+
+We began using the robot class on the Pi and tweaked our code to work with the Pi’s resolution and set up. The next step is to integrate this into our code if this is the option we want to go with.
+
+**Day 7:**
+
+**AM:**
+
+We decided on using google duo as the hosting for the video call as the intercom plugin is difficult to work around especially when trying to make it work on a website. We now have an idea what our final product would look like. We also set up a basic website to host the livestream of the camera and are working on adding a button to begin the video call.
+
+
+
